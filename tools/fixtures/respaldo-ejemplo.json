@@ -1,0 +1,7 @@
+{"app":"SolarFactura","schemaVersion":5,"exportedAt":"2026-01-01T00:00:00.000Z","data":{
+ "biz":{"name":"Empresa de ejemplo","cur":"$","curc":"USD","fxActiveSource":"elToque","fxSources":{"elToque":{"rates":{"CUP":1,"USD":400},"updatedAt":"2026-01-01T00:00:00.000Z"}}},
+ "clients":[{"id":"c1","name":"Cliente de ejemplo"}],
+ "items":[{"id":"i1","n":"Panel de ejemplo","p":100,"c":60,"u":"ud","k":"panel"}],
+ "docs":[{"id":"d1","type":"F","num":"F-0001","cid":"c1","date":"2026-01-01","status":"Pagada","currencyCode":"USD","currencySymbol":"$",
+   "lines":[{"i":"i1","n":"Panel de ejemplo","q":1,"p":100,"c":60,"dt":"","dv":0}],"disc":0,"fxReference":{"status":"confirmed","currency":"USD","rateToCUP":400,"source":"El Toque"}}],
+ "audit":[],"periods":[],"projects":[],"workOrders":[],"expenses":[],"fxHistory":[],"purchases":[],"tools":[],"maintenance":[]}}
